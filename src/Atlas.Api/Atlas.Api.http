@@ -1,0 +1,32 @@
+@baseUrl = http://localhost:5047
+
+
+GET {{baseUrl}}/api/lifetime
+
+### Get all customers
+GET {{baseUrl}}/api/customers
+
+### Get customer by ID
+GET {{baseUrl}}/api/customers/1
+
+### Create customer
+POST {{baseUrl}}/api/customers
+Content-Type: application/json
+
+{
+    "name": "Charlie",
+    "email": "charlie@example.com"
+}
+
+### Update customer
+PUT {{baseUrl}}/api/customers/3
+Content-Type: application/json
+
+{
+    "name": "Charles",
+    "email": "charles@example.com"
+}
+
+### Delete customer
+DELETE {{baseUrl}}/api/customers/3
+
